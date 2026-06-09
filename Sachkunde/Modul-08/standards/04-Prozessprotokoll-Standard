@@ -1,0 +1,55 @@
+# Prozessprotokoll-Standard
+
+Jeder relevante Build-Schritt erzeugt einen Protokolleintrag nach diesem Schema.
+
+## Eintrag [Nummer] – [Kurzname]
+
+### Phase
+Zum Beispiel: Strukturdiagnose, Quellen-Inventar, Musterkapitel, Review, Modul-Ausbau, Retrospektive.
+
+### Kontext
+Was wurde gerade bearbeitet?
+
+### Ziel
+Was sollte erreicht werden?
+
+### Vorgehen
+Was wurde konkret getan?
+
+### Ergebnis
+Was kam heraus?
+
+### Qualitätsbewertung
+- Bestanden
+- Teilweise bestanden
+- Nicht bestanden
+
+### Was war gut?
+Konkrete positive Beobachtungen.
+
+### Was war nicht erfolgreich?
+Konkrete Schwächen, Fehler, Lücken oder Halluzinationsrisiken.
+
+### Beispiel für schwache Fassung
+Falls vorhanden: eine problematische Aussage oder Struktur.
+
+### Beispiel für bessere Fassung
+Verbesserte Version mit Begründung.
+
+### Korrektur
+Welche Änderung wurde vorgenommen oder empfohlen?
+
+### Generalisierbare Regel
+Welche Regel soll für künftige Module gelten?
+
+### Prompt-Regel-Kandidat
+Formuliere eine konkrete Regel, die später in den generischen Build-Prompt übernommen werden kann.
+
+### Gate-Bezug
+Welches Gate war betroffen?
+
+### Status
+- In generischen Prompt übernehmen
+- Nur Modul-01-spezifisch
+- Noch beobachten
+- Verwerfen
