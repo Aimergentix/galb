@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 2 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 2 aus `inhalte/Inhalt-Modul.md`:
 
 `Leistungen zur Sicherung des Lebensunterhalts einschliesslich der Kosten der Unterkunft, vor allem nach dem SGB II und XII`.
 

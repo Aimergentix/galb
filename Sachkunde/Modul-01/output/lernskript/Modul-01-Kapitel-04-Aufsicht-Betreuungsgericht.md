@@ -53,7 +53,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 4 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` die Aufsicht durch das Betreuungsgericht. Kernnorm ist BGB § 1862. Danach fuehrt das Betreuungsgericht ueber die gesamte Taetigkeit des Betreuers die Aufsicht. Es achtet auf die Einhaltung der Pflichten des Betreuers. Fundstelle: BGB § 1862 Abs. 1.
+Kapitel 4 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` die Aufsicht durch das Betreuungsgericht. Kernnorm ist BGB § 1862. Danach fuehrt das Betreuungsgericht ueber die gesamte Taetigkeit des Betreuers die Aufsicht. Es achtet auf die Einhaltung der Pflichten des Betreuers. Fundstelle: BGB § 1862 Abs. 1.
 
 Der Massstab gerichtlicher Aufsicht ist nicht rein formal. BGB § 1862 Abs. 1 verweist insbesondere bei Anordnungen, Genehmigungen und einstweiligen Massnahmen auf den in BGB § 1821 Abs. 2 bis 4 festgelegten Massstab. Damit sind Wunschbindung, mutmasslicher Wille und Grenzen der Wunschbefolgung auch fuer die gerichtliche Kontrolle wichtig. Fundstellen: BGB §§ 1862 Abs. 1, 1821 Abs. 2 bis 4.
 

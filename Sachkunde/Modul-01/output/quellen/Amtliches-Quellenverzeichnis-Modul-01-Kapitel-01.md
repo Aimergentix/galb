@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 1 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 1 aus `inhalte/Inhalt-Modul.md`:
 
 `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
 
@@ -75,7 +75,7 @@ Ziel ist die Quellenbasis fuer den korrigierten Mini-Pilot zu Modul 01 Kapitel 1
 
 - Das Kapitel muss § 23 BtOG / § 24 BtOG als Registrierung und Berufszugang sauber von § 1816 BGB als gerichtlicher Bestellung im Einzelfall trennen.
 - § 1813 BGB ist nicht als Norm fuer die Betreuerbestellung zu verwenden.
-- Die Ausbildungsquelle ordnet Inhalte aus `2. Errichtung einer Betreuung` inhaltlich dem Kapitelthema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` zu; die finale Gliederung richtet sich nach `inhalte/02-Inhalt-Modul.md`.
+- Die Ausbildungsquelle ordnet Inhalte aus `2. Errichtung einer Betreuung` inhaltlich dem Kapitelthema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` zu; die finale Gliederung richtet sich nach `inhalte/Inhalt-Modul.md`.
 - Aussagen zur Reform 01.01.2023 duerfen als Reformkontext erscheinen, wenn sie mit aktueller Normfundstelle und/oder BT-Drs. 19/24445 abgesichert sind.
 - Praxisbeispiele aus der Ausbildungsquelle duerfen nur verwendet werden, wenn sie keine neue Rechtsaussage ohne Normbezug einfuehren.
 - Review-Entscheidung: Es gibt fuer diesen Arbeitsstand keine weiteren Pruefungskataloge oder offiziellen Ausbildungshinweise ausser dem Schulungsmaterial in `sources/training/`.

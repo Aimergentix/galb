@@ -23,7 +23,7 @@ Status: Review-Entscheidungen nach dem begrenzten Pilot-Testlauf. Keine finale j
 
 - Die Ausbildungsquelle (`.pdf` und `.md`) ist fuer den Pilot als primaere fachliche Quelle nicht ausreichend.
 - Vor einer finalen fachlichen Lernfassung ist zuerst ein amtliches Quellenpaket zu erstellen.
-- Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
+- Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
 - Fuer die finale Lernfassung ist je Aussage eine Normfundstelle und/oder eine Quellenabschnittsmarkierung anzugeben.
 - Alle Inhalte aus Kapitel 1 sind pruefungszentral.
 - Der Pilot wird nach Review korrigiert, bevor Kapitel 2 begonnen wird.
@@ -40,7 +40,7 @@ Status: Review-Entscheidungen nach dem begrenzten Pilot-Testlauf. Keine finale j
 ## Beantwortete Review-Fragen
 
 1. Die Ausbildungsquelle ist als primaere fachliche Quelle nicht ausreichend; zuerst wird ein amtliches Quellenpaket erstellt.
-2. Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
+2. Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
 3. Die finale Lernfassung braucht je Aussage eine Normfundstelle und/oder eine Quellenabschnittsmarkierung.
 4. Alle Inhalte aus Kapitel 1 sind pruefungszentral.
 5. Der Pilot wird nach Review korrigiert, bevor Kapitel 2 begonnen wird.

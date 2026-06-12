@@ -6,7 +6,7 @@ Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. K
 
 - erkannte Modulnummer: Modul 1.
 - erkannter Modultitel: Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht.
-- erkannte Quelle der Modulstruktur: `inhalte/02-Inhalt-Modul.md`, dort mit Verweis auf `https://www.gesetze-im-internet.de/btregv/anlage.html`.
+- erkannte Quelle der Modulstruktur: `inhalte/Inhalt-Modul.md`, dort mit Verweis auf `https://www.gesetze-im-internet.de/btregv/anlage.html`.
 - erkannte Kapitel:
   1. Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung
   2. Anordnung eines Einwilligungsvorbehalts: Voraussetzungen, Grenzen, Verfahren
@@ -17,14 +17,14 @@ Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. K
 - ausgewaehltes Testkapitel: Kapitel 1, Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung.
 - Unklarheiten:
   - Die Ausbildungsquelle `GBB Skript Modul 01 - Betreuerbestellung-vanilla-markdown.md` nennt auf den Folien 2 und 10 ebenfalls das Thema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`, fuehrt die Inhalte zu Verfahren und Sachverhaltsermittlung aber ueberwiegend im Abschnitt `2. Errichtung einer Betreuung`.
-  - Review-Entscheidung: Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
-  - Korrektur fuer diesen Pilot: Passagen zum Verfahren einer Betreuerbestellung und zur Sachverhaltsermittlung aus dem Abschnitt `2. Errichtung einer Betreuung` duerfen Kapitel 1 nur zugeordnet werden, soweit sie das in `inhalte/02-Inhalt-Modul.md` genannte Thema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` belegen.
+  - Review-Entscheidung: Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
+  - Korrektur fuer diesen Pilot: Passagen zum Verfahren einer Betreuerbestellung und zur Sachverhaltsermittlung aus dem Abschnitt `2. Errichtung einer Betreuung` duerfen Kapitel 1 nur zugeordnet werden, soweit sie das in `inhalte/Inhalt-Modul.md` genannte Thema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` belegen.
 
 ## 2. Quellen-Inventar
 
 ### Sichere Quellen
 
-- `inhalte/02-Inhalt-Modul.md`: Modulstruktur mit Verweis auf die BtRegV-Anlage bei Gesetze im Internet.
+- `inhalte/Inhalt-Modul.md`: Modulstruktur mit Verweis auf die BtRegV-Anlage bei Gesetze im Internet.
 
 ### Arbeitsquellen mit eingeschraenktem Quellenstatus
 
@@ -54,7 +54,7 @@ Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. K
 
 Nach Bearbeitung dieses Musterkapitels soll die lernende Person:
 
-- die in der Modulstruktur genannte Themenklammer `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` wiedergeben koennen. Herkunftsmarkierung: Quelle `inhalte/02-Inhalt-Modul.md`.
+- die in der Modulstruktur genannte Themenklammer `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung` wiedergeben koennen. Herkunftsmarkierung: Quelle `inhalte/Inhalt-Modul.md`.
 - die Registrierung beruflicher Betreuer nach § 23 BtOG als oeffentlich-rechtliche Statusvoraussetzung fuer den Berufszugang von der gerichtlichen Bestellung im Einzelfall nach § 1816 BGB unterscheiden koennen. Herkunftsmarkierung: Review-Korrektur mit amtlichem Normabgleich zu § 19 Abs. 2, § 23 und § 24 BtOG sowie § 1816 BGB.
 - die in der Ausbildungsquelle beschriebenen Grundlinien des Betreuungsverfahrens benennen koennen: Antrag oder amtswegiges Taetigwerden, persoenliche Anhoerung, Sachverstaendigengutachten oder aerztliches Zeugnis, Einbeziehung weiterer Personen und Entscheidung des Gerichts. Herkunftsmarkierung: Quelle `GBB Skript`, quellennahe Zusammenfassung.
 - den Unsicherheitsstatus des Pilotkapitels erklaeren koennen. Herkunftsmarkierung: Noch zu pruefen.
@@ -63,7 +63,7 @@ Nach Bearbeitung dieses Musterkapitels soll die lernende Person:
 
 #### Quelle: Modulstruktur
 
-- `inhalte/02-Inhalt-Modul.md` nennt fuer Modul 1 den Titel `Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht` und als erstes Thema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
+- `inhalte/Inhalt-Modul.md` nennt fuer Modul 1 den Titel `Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht` und als erstes Thema `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
 - Prüfungsrelevanz: Diese Quelle bestimmt, welches Thema im Pilot bearbeitet werden darf.
 - Praxis / Interpretation: Aus dieser Struktur allein lassen sich noch keine materiellen Rechtsaussagen ableiten.
 
@@ -78,7 +78,7 @@ Nach Bearbeitung dieses Musterkapitels soll die lernende Person:
 ### Unsicherheitsstatus
 
 - Gesicherte Aussagen:
-  - Modul 1 traegt nach `inhalte/02-Inhalt-Modul.md` den Titel `Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht`.
+  - Modul 1 traegt nach `inhalte/Inhalt-Modul.md` den Titel `Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht`.
   - Das erste Thema lautet `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
   - Die Ausbildungsquelle enthaelt Passagen zu § 23 BtOG, § 1814 BGB, § 278 FamFG, § 279 FamFG, § 280 FamFG, § 276 FamFG, § 294 Abs. 3 FamFG, § 1816 Abs. 3 und 6 BGB sowie § 15 RPflG.
   - Review-Entscheidung: Alle Inhalte aus Kapitel 1 sind pruefungszentral.
@@ -104,7 +104,7 @@ Nach Bearbeitung dieses Musterkapitels soll die lernende Person:
 
 ### Quellennahe Zusammenfassung
 
-#### Quelle: `inhalte/02-Inhalt-Modul.md`
+#### Quelle: `inhalte/Inhalt-Modul.md`
 
 Das Modul 1 behandelt die Betreuerbestellung und die Zusammenarbeit mit dem Betreuungsgericht. Das erste Thema umfasst Voraussetzungen, Verfahren und Sachverhaltsermittlung der Betreuerbestellung.
 
@@ -120,7 +120,7 @@ Zur Sachverhaltsermittlung nennt die Quelle insbesondere die persoenliche Anhoer
 
 ### Prüfungssichere Kernaussagen
 
-- Herkunftsmarkierung: Quelle `inhalte/02-Inhalt-Modul.md`. Kapitel 1 des Piloten behandelt nur `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
+- Herkunftsmarkierung: Quelle `inhalte/Inhalt-Modul.md`. Kapitel 1 des Piloten behandelt nur `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
 - Herkunftsmarkierung: Quelle `GBB Skript`, quellennahe Zusammenfassung. § 1814 BGB wird in der Ausbildungsquelle als zentrale Norm fuer die Voraussetzungen der rechtlichen Betreuung dargestellt.
 - Herkunftsmarkierung: Quelle `GBB Skript`, quellennahe Zusammenfassung. Die Quelle betont beim Tatbestand der Betreuung den konkreten rechtlichen Unterstuetzungsbedarf.
 - Herkunftsmarkierung: Quelle `GBB Skript`, quellennahe Zusammenfassung. Das Verfahren kann nach der Quelle auf Antrag der betroffenen Person oder von Amts wegen aufgrund einer Anregung beginnen.
@@ -162,7 +162,7 @@ Noch zu pruefen: Dieses Pruefschema ist aus der Ausbildungsquelle abgeleitet, ab
 ### Typische Prüfungsfragen
 
 1. Welche Quelle bestimmt im Pilot die Modul- und Kapitelstruktur?
-   - Musterantwort: Die Struktur stammt aus `inhalte/02-Inhalt-Modul.md`; dort wird auf die BtRegV-Anlage bei Gesetze im Internet verwiesen.
+   - Musterantwort: Die Struktur stammt aus `inhalte/Inhalt-Modul.md`; dort wird auf die BtRegV-Anlage bei Gesetze im Internet verwiesen.
 
 2. Welche Voraussetzungen fuer die Registrierung als beruflicher Betreuer nennt die Ausbildungsquelle zu § 23 Abs. 1 BtOG?
    - Musterantwort: Persoenliche Eignung und Zuverlaessigkeit, ausreichende Sachkunde und Berufshaftpflichtversicherung. Herkunftsmarkierung: Quelle `GBB Skript`.
@@ -202,12 +202,12 @@ Eine Nachbarin teilt dem Betreuungsgericht mit, dass eine volljaehrige Person ih
 
 ### Kurzfassung
 
-Kapitel 1 des Piloten behandelt nach `inhalte/02-Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung. Zentral ist die Trennung zwischen Registrierung und Bestellung: Die Registrierung nach § 23 BtOG ist die oeffentlich-rechtliche Statusvoraussetzung fuer den Berufszugang und erfolgt nach § 24 Abs. 3 BtOG durch Verwaltungsakt der Stammbehoerde. Die gerichtliche Bestellung nach § 1816 BGB ist die funktionale Zuweisung der konkreten Betreuungsfuehrung im Einzelfall. Die Registrierung ist notwendig fuer eine berufliche Bestellung, begruendet aber keinen Anspruch auf Bestellung. Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`; die Ausbildungsquelle wird nur quellenkritisch und nach Original-PDF-Abgleich verwendet. Vor einer finalen Lernfassung muessen amtliche Normtexte erstellt und je Aussage Normfundstellen und/oder Quellenabschnittsmarkierungen ergaenzt werden.
+Kapitel 1 des Piloten behandelt nach `inhalte/Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung. Zentral ist die Trennung zwischen Registrierung und Bestellung: Die Registrierung nach § 23 BtOG ist die oeffentlich-rechtliche Statusvoraussetzung fuer den Berufszugang und erfolgt nach § 24 Abs. 3 BtOG durch Verwaltungsakt der Stammbehoerde. Die gerichtliche Bestellung nach § 1816 BGB ist die funktionale Zuweisung der konkreten Betreuungsfuehrung im Einzelfall. Die Registrierung ist notwendig fuer eine berufliche Bestellung, begruendet aber keinen Anspruch auf Bestellung. Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`; die Ausbildungsquelle wird nur quellenkritisch und nach Original-PDF-Abgleich verwendet. Vor einer finalen Lernfassung muessen amtliche Normtexte erstellt und je Aussage Normfundstellen und/oder Quellenabschnittsmarkierungen ergaenzt werden.
 
 ### Karteikarten
 
 - Frage: Wie lautet das Testkapitel?
-  Antwort: Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung. Herkunftsmarkierung: `inhalte/02-Inhalt-Modul.md`.
+  Antwort: Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung. Herkunftsmarkierung: `inhalte/Inhalt-Modul.md`.
 
 - Frage: Welche drei Voraussetzungen nennt die Ausbildungsquelle fuer die Registrierung als beruflicher Betreuer?
   Antwort: Persoenliche Eignung und Zuverlaessigkeit, ausreichende Sachkunde und Berufshaftpflichtversicherung. Herkunftsmarkierung: `GBB Skript`.
@@ -222,7 +222,7 @@ Kapitel 1 des Piloten behandelt nach `inhalte/02-Inhalt-Modul.md` die Betreuerbe
   Antwort: Antrag der betroffenen Person oder amtswegiges Taetigwerden aufgrund einer Anregung. Herkunftsmarkierung: `GBB Skript`.
 
 - Frage: Was ist im Pilot zur Gliederung noch zu pruefen?
-  Antwort: Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`; zu pruefen ist nur noch, welche Quellenabschnitte diese Struktur belastbar belegen. Herkunftsmarkierung: Review-Entscheidung.
+  Antwort: Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`; zu pruefen ist nur noch, welche Quellenabschnitte diese Struktur belastbar belegen. Herkunftsmarkierung: Review-Entscheidung.
 
 ### Offene Punkte
 
@@ -238,8 +238,8 @@ Kapitel 1 des Piloten behandelt nach `inhalte/02-Inhalt-Modul.md` die Betreuerbe
 
 - Status: bestanden.
 - Begruendung: Modulnummer, Modultitel, Strukturquelle, erkannte Kapitel und Testkapitel wurden erfasst.
-- erkannte Risiken: Die Ausbildungsquelle ist intern anders gegliedert als `inhalte/02-Inhalt-Modul.md`.
-- notwendige Korrekturen: Gliederungsabweichungen nach `inhalte/02-Inhalt-Modul.md` entscheiden und Quellenabschnitte entsprechend umsortieren.
+- erkannte Risiken: Die Ausbildungsquelle ist intern anders gegliedert als `inhalte/Inhalt-Modul.md`.
+- notwendige Korrekturen: Gliederungsabweichungen nach `inhalte/Inhalt-Modul.md` entscheiden und Quellenabschnitte entsprechend umsortieren.
 
 ### Gate 2: Quellen-Gate
 
@@ -286,6 +286,6 @@ Empfohlene naechste Review-Schritte:
 
 1. `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md` anwenden und ein amtliches Quellenverzeichnis fuer Kapitel 1 erstellen.
 2. Original-PDF gegen die Markdown-Konvertierung abgleichen.
-3. Kapitel 1 nach `inhalte/02-Inhalt-Modul.md` fuehren und Quellenabschnitte entsprechend markieren.
+3. Kapitel 1 nach `inhalte/Inhalt-Modul.md` fuehren und Quellenabschnitte entsprechend markieren.
 4. Jede finale Aussage mit Normfundstelle und/oder Quellenabschnittsmarkierung versehen.
 5. Danach das Musterkapitel korrigieren, bevor Kapitel 2 begonnen wird.

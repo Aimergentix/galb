@@ -18,7 +18,7 @@ Lies zuerst:
 
 1. `START-HERE.md`
 2. `standards/01-Projektstandard.md`
-3. `inhalte/02-Inhalt-Modul.md`
+3. `inhalte/Inhalt-Modul.md`
 
 Optional, aber nicht als primaere Rechtsquelle:
 
@@ -51,7 +51,7 @@ Markiere:
 
 ## Arbeitsschritte
 
-1. Ermittle aus `inhalte/02-Inhalt-Modul.md` das zu pruefende Modul und Kapitel.
+1. Ermittle aus `inhalte/Inhalt-Modul.md` das zu pruefende Modul und Kapitel.
 2. Extrahiere alle genannten Normen, Gesetze, Verordnungen und amtlichen Quellenhinweise.
 3. Pruefe fuer jede Norm den aktuellen amtlichen Fundort.
 4. Ergaenze fehlende, fuer das Kapitel naheliegende amtliche Normen nur, wenn sie aus der Modulstruktur oder vorhandenen Quellen plausibel abgeleitet sind; markiere sie als `Rechercheergaenzung`.

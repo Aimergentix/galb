@@ -6,9 +6,9 @@ Status: Korrigierte Arbeitsfassung nach erstem amtlichen Quellenlauf. Keine fina
 
 - Modul: Modul 1.
 - Modultitel: Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht.
-- Strukturquelle: `inhalte/02-Inhalt-Modul.md` mit Verweis auf die BtRegV-Anlage.
+- Strukturquelle: `inhalte/Inhalt-Modul.md` mit Verweis auf die BtRegV-Anlage.
 - Testkapitel: `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
-- Strukturentscheidung: Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
+- Strukturentscheidung: Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
 - Ausbildungsquellen-Abweichung: Die Ausbildungsquelle behandelt verfahrensbezogene Inhalte ueberwiegend unter `2. Errichtung einer Betreuung`; diese Abschnitte werden nur insoweit Kapitel 1 zugeordnet, wie sie Voraussetzungen, Verfahren oder Sachverhaltsermittlung der Betreuerbestellung betreffen.
 
 ## 2. Quellenbasis
@@ -55,7 +55,7 @@ Der Abgleich steht in `builds/pilot-kapitel-01/PDF-Abgleich-Modul-01-Kapitel-01.
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 1 behandelt nach der BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung.
+Kapitel 1 behandelt nach der BtRegV-Anlage und `inhalte/Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung.
 
 BGB § 1814 regelt die Voraussetzungen der rechtlichen Betreuung. Ein Betreuer wird bestellt, wenn ein Volljaehriger seine Angelegenheiten ganz oder teilweise rechtlich nicht besorgen kann und dies auf Krankheit oder Behinderung beruht. Gegen den freien Willen des Volljaehrigen darf kein Betreuer bestellt werden. Die Bestellung muss erforderlich sein; andere Hilfen oder eine geeignete Bevollmaechtigung koennen die Bestellung entbehrlich machen. Die Bestellung erfolgt auf Antrag des Volljaehrigen oder von Amts wegen.
 

@@ -6,7 +6,7 @@ Status: Quellen-Gate vor fachlicher Ausarbeitung. Keine finale juristische Freig
 
 - Kapitel: `Sozialleistungsansprueche nach dem SGB V, VI und XI`
 - Quellenverzeichnis: `output/quellen/Amtliches-Quellenverzeichnis-Modul-08-Kapitel-03.md`
-- Strukturgrundlage: `inhalte/02-Inhalt-Modul.md`
+- Strukturgrundlage: `inhalte/Inhalt-Modul.md`
 
 ## Gate 1: Struktur
 

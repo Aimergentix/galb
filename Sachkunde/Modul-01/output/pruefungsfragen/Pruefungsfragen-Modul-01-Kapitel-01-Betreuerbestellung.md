@@ -5,7 +5,7 @@ Status: Abgeleitet aus `output/lernskript/Modul-01-Kapitel-01-Betreuerbestellung
 ## Fragen Mit Musterantworten
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 01 Kapitel 1?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Welche Norm regelt die Voraussetzungen der rechtlichen Betreuung?
    - Musterantwort: BGB § 1814.

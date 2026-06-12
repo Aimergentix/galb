@@ -58,7 +58,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 1 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung. Die BtRegV-Anlage ist die Strukturquelle fuer Modul 1; sie entscheidet bei Gliederungsabweichungen gegenueber der Ausbildungsquelle.
+Kapitel 1 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` die Betreuerbestellung mit Voraussetzungen, Verfahren und Sachverhaltsermittlung. Die BtRegV-Anlage ist die Strukturquelle fuer Modul 1; sie entscheidet bei Gliederungsabweichungen gegenueber der Ausbildungsquelle.
 
 BGB § 1814 regelt die Voraussetzungen der rechtlichen Betreuung. Ein Betreuer wird bestellt, wenn ein Volljaehriger seine Angelegenheiten ganz oder teilweise rechtlich nicht besorgen kann und dies auf Krankheit oder Behinderung beruht. Gegen den freien Willen des Volljaehrigen darf ein Betreuer nicht bestellt werden. Die Bestellung muss erforderlich sein; sie ist insbesondere nicht erforderlich, soweit eine geeignete Bevollmaechtigung oder andere Hilfen ausreichen. Die Bestellung erfolgt auf Antrag des Volljaehrigen oder von Amts wegen. Die Gesetzesmaterialien beschreiben § 1814 BGB als Fundamentalnorm und betonen den rechtlichen Unterstuetzungsbedarf sowie den Erforderlichkeitsgrundsatz. Fundstellen: BGB § 1814; BT-Drs. 19/24445, `Zu § 1814`.
 

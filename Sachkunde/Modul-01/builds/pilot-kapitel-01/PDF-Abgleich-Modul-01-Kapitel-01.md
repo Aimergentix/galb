@@ -36,7 +36,7 @@ Die Markdown-Konvertierung bildet die geprueften PDF-Abschnitte inhaltlich weitg
 
 - Die Ausbildungsquelle verwendet unter `1. Betreuerbestellung` vor allem § 23 BtOG zur Registrierung beruflicher Betreuer. Das ist fuer den Berufszugang relevant, aber nicht identisch mit der gerichtlichen Bestellung im Einzelfall.
 - Inhalte zu Voraussetzungen, Verfahren und Sachverhaltsermittlung stehen in der Ausbildungsquelle ueberwiegend unter `2. Errichtung einer Betreuung`.
-- Die Modulstruktur aus `inhalte/02-Inhalt-Modul.md` entscheidet bei dieser Gliederungsabweichung.
+- Die Modulstruktur aus `inhalte/Inhalt-Modul.md` entscheidet bei dieser Gliederungsabweichung.
 - Aussagen mit Reformbezug zum 01.01.2023 sind als Ausbildungsquellenhinweise brauchbar, muessen aber auf aktuelle amtliche Normtexte zurueckgefuehrt werden.
 
 ## Verwendung Fuer Den Mini-Pilot

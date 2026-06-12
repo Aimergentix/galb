@@ -1,0 +1,560 @@
+/***************************************/
+/*         reset css of widget         */
+.glWgt {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 1.5em;
+  font-weight: normal;
+  color: #333;
+  background: #fff;
+}
+
+.glWgt ul, .glWgt li, .glWgt h1, .glWgt h2, .glWgt h3, .glWgt h4, .glWgt button, .glWgt p {
+  margin: 0;
+  padding: 0;
+}
+
+.glWgt h1, .glWgt h2, .glWgt h3, .glWgt h4 {
+  font-size: 1em;
+  font-weight: normal;
+}
+
+.glWgt table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.glWgt img {
+  border: 0;
+}
+
+.glWgt em, .glWgt strong {
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+.glWgt li {
+  list-style: none;
+}
+
+.glWgt button {
+  font-family: inherit;
+  font-size: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+.glWgt a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+.glWgt a:link, .glWgt a:visited {
+  text-decoration: none;
+}
+
+.glWgt a:hover, .glWgt a:active {
+  text-decoration: underline;
+}
+
+/**********************************/
+/***        basis styles        ***/
+/* This needs to be first because FF3 is now supporting this */
+.glWgt_clearfix {
+  display: inline-block;
+}
+
+/* Solves floating-problem */
+.glWgt_clearfix:after {
+  clear: both;
+  display: block;
+  content: " ";
+  height: 0;
+  visibility: hidden;
+  font-size: 0;
+}
+
+.glWgt_clearfix {
+  display: inline-block;
+}
+
+/* Hide these rules from IE-mac \*/
+* html .glWgt_clearfix {
+  height: 1%;
+}
+
+.glWgt_clearfix {
+  display: block;
+}
+
+li.glWgt_clearfix {
+  display: list-item;
+}
+
+/* End hide from IE-mac */
+.glWgt_clear {
+  clear: both;
+  height: 0;
+  font-size: 1px;
+  line-height: 0;
+}
+
+/***************************/
+/***        Stars        ***/
+.glWgt_rating_star, .glWgt_review_star {
+  position: relative;
+  float: left;
+  margin-right: 0.5rem;
+  background: transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) no-repeat;
+  width: 95px;
+  height: 20px;
+}
+
+.glWgt_review_star {
+  width: 65px;
+  height: 13px;
+  margin-top: 3px;
+  margin-right: 0.2rem;
+}
+
+.glWgt_rating_star_txt, .glWgt_review_star_txt {
+  display: none;
+}
+
+.glWgt_rating_star_0 {
+  background-position: 0 0;
+}
+
+.glWgt_rating_star_1 {
+  background-position: 0 -70px;
+}
+
+.glWgt_rating_star_2 {
+  background-position: 0 -140px;
+}
+
+.glWgt_rating_star_3 {
+  background-position: 0 -210px;
+}
+
+.glWgt_rating_star_4 {
+  background-position: 0 -280px;
+}
+
+.glWgt_rating_star_5 {
+  background-position: 0 -350px;
+}
+
+.glWgt_rating_star_05 {
+  background-position: -140px 0;
+}
+
+.glWgt_rating_star_15 {
+  background-position: -140px -70px;
+}
+
+.glWgt_rating_star_25 {
+  background-position: -140px -140px;
+}
+
+.glWgt_rating_star_35 {
+  background-position: -140px -210px;
+}
+
+.glWgt_rating_star_45 {
+  background-position: -140px -280px;
+}
+
+/* Small Rating in user-review */
+.glWgt_review_star_1 {
+  background-position: -280px -70px;
+}
+
+.glWgt_review_star_2 {
+  background-position: -280px -140px;
+}
+
+.glWgt_review_star_3 {
+  background-position: -280px -210px;
+}
+
+.glWgt_review_star_4 {
+  background-position: -280px -280px;
+}
+
+.glWgt_review_star_5 {
+  background-position: -280px -350px;
+}
+
+/*******************************************/
+/***        Widget Styling global        ***/
+.glWgt {
+  border: 2px solid #b0bc00;
+  border-top-width: 5px;
+  overflow: hidden;
+}
+
+.glWgt_intro {
+  font-size: 1.167em;
+  padding: 0.333em 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.glWgt_loc {
+  font-size: 1.167em;
+  font-weight: 700;
+  padding-bottom: 0.5em;
+}
+
+.glWgt_rating {
+  width: 160px;
+  margin: 0 auto;
+  overflow: hidden;
+  margin-bottom: 1em;
+}
+
+.glWgt_btn {
+  display: block;
+  height: 26px;
+  width: 133px;
+  background: transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) no-repeat -420px -210px;
+}
+
+.glWgt_btn_txt {
+  display: block;
+  text-indent: -10000px;
+}
+
+.glWgt_btn_reviewUs {
+  margin: 0 auto 1em;
+}
+
+.glWgt_rating_info {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.glWgt_rating_sense {
+  font-weight: 700;
+  padding-bottom: 1em;
+}
+
+.glWgt_btm {
+  padding: 0.5em 0.5em 0.333em;
+  background-color: #b0bc00;
+}
+
+.glWgt #area {
+  margin-bottom: 0;
+}
+
+.glWgt_btm_logo {
+  display: block;
+  width: 80px;
+  height: 35px;
+  margin: 0 auto;
+  background: transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) no-repeat -560px 0;
+}
+
+.glWgt_logo_txt {
+  display: block;
+  text-indent: -10000px;
+}
+
+.glWgt_entry_imgUser {
+  position: relative;
+  float: left;
+  margin-left: 0.5em;
+  width: 35px;
+  height: 35px;
+  overflow: hidden;
+  background: transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) no-repeat -420px 0;
+}
+
+.glWgt_entry_imgUser_mm {
+  position: relative;
+  float: left;
+  margin-left: 0.5em;
+  width: 35px;
+  height: 35px;
+  overflow: hidden;
+  background: transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) no-repeat -420px -140px;
+}
+
+.smlRtg.meinungsmeister {
+  background: url(/images/f95daa5868/de/widget/common.png) no-repeat scroll 0 0 transparent;
+  height: 13px;
+  width: 65px;
+  text-indent: -10000px;
+  /*float: right;*/
+  display: inline-block;
+}
+
+.smlRtg.meinungsmeister.star0 {
+  background-position: -2195px 0;
+}
+
+.smlRtg.meinungsmeister.star1 {
+  background-position: -2195px -13px;
+}
+
+.smlRtg.meinungsmeister.star2 {
+  background-position: -2195px -26px;
+}
+
+.smlRtg.meinungsmeister.star3 {
+  background-position: -2195px -39px;
+}
+
+.smlRtg.meinungsmeister.star4 {
+  background-position: -2195px -52px;
+}
+
+.smlRtg.meinungsmeister.star5 {
+  background-position: -2195px -65px;
+}
+
+.smlRtg.meinungsmeister.star05 {
+  background-position: -2195px 0;
+}
+
+.smlRtg.meinungsmeister.star15 {
+  background-position: -2195px -117px;
+}
+
+.smlRtg.meinungsmeister.star25 {
+  background-position: -2195px -104px;
+}
+
+.smlRtg.meinungsmeister.star35 {
+  background-position: -2195px -91px;
+}
+
+.smlRtg.meinungsmeister.star45 {
+  background-position: -2195px -79px;
+}
+
+.glWgt_entry_imgUser_female {
+  background-position: -420px -70px;
+}
+
+.glWgt_entry_imgUser_img {
+  margin: 2px;
+  width: 26px;
+}
+
+.glWgt_entry_review {
+  position: relative;
+  margin: 0 0.5em 0 45px;
+}
+
+/**************************************************/
+/***        small widget without reviews        ***/
+.glWgt_s .glWgt_intro {
+  background-color: transparent;
+}
+
+/***********************************************/
+/***        large widget with reviews        ***/
+.glWgt_l {
+  border-top-width: 2px;
+}
+
+.glWgt_l .glWgt_intro {
+  background-color: #b0bc00;
+  margin: 1px 1px 1em;
+  color: #fff;
+  font-weight: 700;
+}
+
+.glWgt_reviews {
+  position: relative;
+  text-align: left;
+  padding-top: 1em;
+  /*background:transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) repeat-x 0 -420px;*/
+  border-top: 1px dotted #333;
+  overflow: hidden;
+}
+
+.glWgt_reviews_entry {
+  padding-bottom: 0.5em;
+}
+
+.glWgt_review_time,
+.glWgt_review_mm_legal {
+  color: #8b8787;
+  font-size: 0.833em;
+}
+
+.glWgt_review_mm_star {
+  color: #3366cc;
+}
+
+.glWgt_review_mm_hinweis {
+  padding: 0 0.5em 0.5em 0.5em;
+}
+
+.glWgt_review_mm_legal_body {
+  display: none;
+  text-align: left;
+}
+
+.glWgt_rating_amount {
+  margin-bottom: 0.25rem;
+}
+
+.glWgt_l .glWgt_rating_amount {
+  padding-top: 0.5em;
+  /*background:transparent url(/images/f95daa5868/de/widget/widget_loc_multi.png) repeat-x 0 -420px;*/
+  border-top: 1px dotted #333;
+}
+
+/*******************************************/
+/***        widget with red color        ***/
+.glWgt_col2 {
+  border-color: #c63326;
+}
+
+.glWgt_col2 .glWgt_intro {
+  background-color: #c63326;
+}
+
+.glWgt_col2 .glWgt_btm {
+  background-color: #c63326;
+}
+
+.glWgt_col2 .glWgt_btm_logo {
+  background-position: -560px -70px;
+}
+
+/*******************************************/
+/***        widget with gray color        ***/
+.glWgt_col3 {
+  border-color: #ccc;
+}
+
+.glWgt_col3 .glWgt_intro {
+  background-color: #e3e3e3;
+  color: #333;
+}
+
+.glWgt_col3 .glWgt_btm {
+  background-color: #fff;
+}
+
+.glWgt_col3 .glWgt_btm_logo {
+  background-position: -560px -210px;
+}
+
+/*******************************************/
+/***        widget with blue color        ***/
+.glWgt_col4 {
+  border-color: #445578;
+}
+
+.glWgt_col4 .glWgt_intro {
+  background-color: #445578;
+}
+
+.glWgt_col4 .glWgt_btm {
+  background-color: #445578;
+}
+
+.glWgt_col4 .glWgt_btm_logo {
+  background-position: -560px -280px;
+}
+
+/*****************************************************/
+/***        widget with user defined colors        ***/
+.glWgt_btm_black {
+  background-color: #000;
+}
+
+.glWgt_btm_black .glWgt_btm_logo {
+  background-position: -560px -140px;
+}
+
+.glWgt_btm_white {
+  background-color: #fff;
+}
+
+.glWgt_btm_white .glWgt_btm_logo {
+  background-position: -560px -210px;
+}
+
+.glWgt_btm_green {
+  background-color: #b0bc00;
+}
+
+.glWgt_btm_green .glWgt_btm_logo {
+  background-position: -560px 0;
+}
+
+.glWgt_btm_red {
+  background-color: #c63326;
+}
+
+.glWgt_btm_red .glWgt_btm_logo {
+  background-position: -560px -70px;
+}
+
+.glWgt_btm_blue {
+  background-color: #445578;
+}
+
+.glWgt_btm_blue .glWgt_btm_logo {
+  background-position: -560px -280px;
+}
+
+#area.icon {
+  background-position: 5px -1183px;
+}
+
+#home.icon {
+  background-position: 5px -62px;
+}
+
+.glWgt_label {
+  color: #8b8787;
+  font-size: 0.917em;
+}
+
+.glWgt .glWgt_p {
+  margin: 1em 0 0.1em 0;
+  padding: 0 15px 0 15px;
+  display: block;
+}
+.glWgt .glWgt_p > input {
+  margin-bottom: 0;
+}
+
+.glWgt_p .searchBtn {
+  margin-bottom: 1em;
+}
+
+.glWgt_p label {
+  font-size: 0.917em;
+}
+
+.glWgt input.icon {
+  background: url(/images/f95daa5868/de/multis/forms.png) no-repeat scroll 5px 9px #FFFFFF;
+  border: 1px solid #CECECE;
+  font-size: 1.25em;
+  padding: 6px 3px;
+  padding-left: 25px;
+}
+
+.glWgt .searchBtn {
+  background: url(/images/f95daa5868/de/multis/basic.png) no-repeat scroll 0 -70px transparent;
+  width: 76px;
+  background-color: #FFFFFF;
+  border: medium none;
+  cursor: pointer;
+  height: 26px;
+  overflow: hidden;
+}
+
+.glWgt .searchBtn span {
+  display: none;
+}

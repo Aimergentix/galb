@@ -54,7 +54,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 5 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` Berichtspflichten, Auskunftspflichten und Mitteilungspflichten. Diese Pflichten haben unterschiedliche Adressaten: das Betreuungsgericht, nahestehende Angehoerige oder Vertrauenspersonen und bei beruflichen Betreuern die Stammbehoerde. Fundstellen: BGB §§ 1822, 1863, 1864; BtOG § 25.
+Kapitel 5 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` Berichtspflichten, Auskunftspflichten und Mitteilungspflichten. Diese Pflichten haben unterschiedliche Adressaten: das Betreuungsgericht, nahestehende Angehoerige oder Vertrauenspersonen und bei beruflichen Betreuern die Stammbehoerde. Fundstellen: BGB §§ 1822, 1863, 1864; BtOG § 25.
 
 BGB § 1863 regelt Berichte ueber die persoenlichen Verhaeltnisse des Betreuten. Mit Uebernahme der Betreuung hat der Betreuer einen Anfangsbericht zu erstellen. Der Anfangsbericht enthaelt insbesondere Angaben zur persoenlichen Situation, zu Zielen der Betreuung, zu bereits durchgefuehrten und beabsichtigten Massnahmen sowie zu Wuenschen des Betreuten. Er soll innerhalb von drei Monaten nach Bestellung an das Betreuungsgericht uebersandt werden. Fundstelle: BGB § 1863 Abs. 1.
 

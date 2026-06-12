@@ -4,16 +4,16 @@ Status: Strukturpruefung fuer Modul-08-Start. Keine finale juristische Freigabe.
 
 ## Gepruefte Dateien
 
-- `Inhalt Modul 08.md`
-- `inhalte/02-Inhalt-Modul.md`
-- `Sachkunde/Inhalt Module 1-11.md`
+- `Inhalt-Modul 08.md`
+- `inhalte/Inhalt-Modul.md`
+- `Sachkunde/Inhalt-Module 1-11.md`
 - BtRegV-Anlage zu § 3 Abs. 4: `https://www.gesetze-im-internet.de/btregv/anlage.html`
 
 ## Ergebnis
 
 Die Modulstruktur ist fuer den Build hinreichend bestimmt.
 
-Modul 08 lautet nach BtRegV-Anlage: `Sozialrecht 1: Kenntnisse des Sozialrechts` mit 30 Zeitstunden. Die in `Inhalt Modul 08.md` dokumentierte Struktur entspricht dem Modul-08-Ausschnitt der Gesamtuebersicht und der BtRegV-Anlage.
+Modul 08 lautet nach BtRegV-Anlage: `Sozialrecht 1: Kenntnisse des Sozialrechts` mit 30 Zeitstunden. Die in `Inhalt-Modul 08.md` dokumentierte Struktur entspricht dem Modul-08-Ausschnitt der Gesamtuebersicht und der BtRegV-Anlage.
 
 ## Verbindliche Kapitelstruktur Fuer Den Build
 
@@ -33,5 +33,5 @@ Modul 08 lautet nach BtRegV-Anlage: `Sozialrecht 1: Kenntnisse des Sozialrechts`
 ## Struktur-Gate
 
 - Status: bestanden.
-- Begruendung: Die verbindliche Struktur ist aus `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage ableitbar. Gliederungsabweichungen der Ausbildungsquellen sind dokumentiert und werden nicht als Strukturvorgabe verwendet.
+- Begruendung: Die verbindliche Struktur ist aus `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage ableitbar. Gliederungsabweichungen der Ausbildungsquellen sind dokumentiert und werden nicht als Strukturvorgabe verwendet.
 - Weiterarbeit: Kapitel 1 darf in die Quellenphase gehen. Keine fachliche Ausarbeitung ohne vorheriges Quellenverzeichnis.

@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 4 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 4 aus `inhalte/Inhalt-Modul.md`:
 
 `Aufsicht durch das Betreuungsgericht`.
 
@@ -31,7 +31,7 @@ Ziel ist die Quellenbasis fuer die spaetere Grundfassung zu Modul 01 Kapitel 4. 
 | Quelle | Abschnitt | Stand | Nutzen | Risiko |
 | --- | --- | --- | --- | --- |
 | `sources/training/GBB Skript Modul 1 – Betreuerbestellung –.pdf` | PDF-Seite 68, Abschnitt `5. Aufsicht durch das Betreuungsgericht`; PDF-Seiten 71 bis 77 als Berichtspflichten-Schnittstelle | Quelle bezieht sich auf Reform 01.01.2023, genauer Dokumentstand unklar | Ausbildungsdidaktik, Hinweis auf Rechenschaftsbericht und Rechnungslegung | stark verkuerzt; Kapitel 5 ist separat zu Berichtspflichten zu behandeln |
-| `sources/training/GBB Skript Modul 01 - Betreuerbestellung-vanilla-markdown.md` | Zeilen 818 bis 830 und 851 bis 926 | Konvertierungsstand unklar | maschinenlesbare Arbeitsfassung | Kapitelgrenzen im Schulungsmaterial weichen von `inhalte/02-Inhalt-Modul.md` ab |
+| `sources/training/GBB Skript Modul 01 - Betreuerbestellung-vanilla-markdown.md` | Zeilen 818 bis 830 und 851 bis 926 | Konvertierungsstand unklar | maschinenlesbare Arbeitsfassung | Kapitelgrenzen im Schulungsmaterial weichen von `inhalte/Inhalt-Modul.md` ab |
 
 ## Potenziell Veraltete Quellen
 

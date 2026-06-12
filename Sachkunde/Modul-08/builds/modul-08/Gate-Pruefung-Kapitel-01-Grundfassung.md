@@ -13,7 +13,7 @@ Geprueft wurden:
 
 Grundlagen:
 
-- `inhalte/02-Inhalt-Modul.md`
+- `inhalte/Inhalt-Modul.md`
 - `builds/modul-08/Strukturdiagnose-Modul-08-Grundfassung.md`
 - `output/quellen/Amtliches-Quellenverzeichnis-Modul-08-Kapitel-01.md`
 - `sources/official/Modul-08-Kapitel-01-Amtliche-Fundstellen.md`
@@ -22,7 +22,7 @@ Grundlagen:
 ## Gate 1: Struktur-Gate
 
 - Status: bestanden.
-- Begruendung: Kapitel 1 folgt `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage. Detailthemen der spaeteren Kapitel werden nicht vorweggenommen.
+- Begruendung: Kapitel 1 folgt `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage. Detailthemen der spaeteren Kapitel werden nicht vorweggenommen.
 
 ## Gate 2: Quellen-Gate
 

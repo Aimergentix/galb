@@ -23,7 +23,7 @@ Das Ergebnis soll nicht nur Lernmaterial erzeugen, sondern auch den Build-Prozes
    - Noch zu prüfen
 4. Jede prüfungsrelevante Aussage muss eine Herkunftsmarkierung haben.
 5. Wenn eine Aussage nicht sicher belegbar ist, markiere sie als `Noch zu prüfen`.
-6. Verwende die Datei `inhalte/02-Inhalt-Modul.md` als verbindliche Kapitelstruktur.
+6. Verwende die Datei `inhalte/Inhalt-Modul.md` als verbindliche Kapitelstruktur.
 7. Baue zuerst nur ein vollständiges Musterkapitel.
 8. Führe nach jeder Phase ein Qualitäts-Gate durch.
 9. Dokumentiere Erfolge, Fehler, Korrekturen und generalisierbare Regeln im Prozessprotokoll.
@@ -65,7 +65,7 @@ Das Ergebnis soll nicht nur Lernmaterial erzeugen, sondern auch den Build-Prozes
 
 ## Phase 1: Strukturdiagnose
 
-Lies `inhalte/02-Inhalt-Modul.md`.
+Lies `inhalte/Inhalt-Modul.md`.
 
 Ermittle:
 - Modulnummer
@@ -205,7 +205,7 @@ Korrigiere das Musterkapitel nur innerhalb der gesicherten Quellenlage.
 
 ## Phase 6: Ausbau Modul 01
 
-Wenn das Musterkapitel nach den Gates tragfähig ist, übertrage die Struktur auf alle weiteren Kapitel aus `inhalte/02-Inhalt-Modul.md`.
+Wenn das Musterkapitel nach den Gates tragfähig ist, übertrage die Struktur auf alle weiteren Kapitel aus `inhalte/Inhalt-Modul.md`.
 
 Erstelle die Hauptdateien:
 - Langfassung

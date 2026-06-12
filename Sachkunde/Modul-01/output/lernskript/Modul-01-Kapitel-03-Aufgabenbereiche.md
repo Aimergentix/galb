@@ -55,7 +55,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 3 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` die Aufgabenbereiche beziehungsweise Aufgabenkreise. Die aktuelle Kernnorm ist BGB § 1815. Nach BGB § 1815 Abs. 1 besteht der Aufgabenkreis eines Betreuers aus einem oder mehreren Aufgabenbereichen. Diese Aufgabenbereiche ordnet das Betreuungsgericht im Einzelnen an. Fundstelle: BGB § 1815 Abs. 1.
+Kapitel 3 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` die Aufgabenbereiche beziehungsweise Aufgabenkreise. Die aktuelle Kernnorm ist BGB § 1815. Nach BGB § 1815 Abs. 1 besteht der Aufgabenkreis eines Betreuers aus einem oder mehreren Aufgabenbereichen. Diese Aufgabenbereiche ordnet das Betreuungsgericht im Einzelnen an. Fundstelle: BGB § 1815 Abs. 1.
 
 Der Erforderlichkeitsgrundsatz gilt nicht nur fuer die Betreuung insgesamt, sondern auch fuer ihren Umfang. Ein Aufgabenbereich darf nur angeordnet werden, wenn und soweit dessen rechtliche Wahrnehmung durch einen Betreuer erforderlich ist. Damit ist eine pauschale Betreuung in allen Angelegenheiten mit der aktuellen Struktur nicht vereinbar. Fundstelle: BGB § 1815 Abs. 1 Satz 3; BT-Drs. 19/24445 zur Reformterminologie.
 

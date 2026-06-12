@@ -1,50 +1,40 @@
 # START HERE - Modul 08
 
-## Zweck
+## Zentraler Einstieg
 
-Diese Datei beschreibt, wie Modul 08 nach dem Modul-01-Muster kontrolliert aufgebaut wird.
+1. `Sachkunde/START-HERE.md`
+2. `Sachkunde/standards/02-Build-Prozess-Konzept.md`
+3. `Sachkunde/prompts/Modul-Build-Prompt.md`
 
-## Reihenfolge
+## Modul-spezifisch
 
-1. Projektstandard lesen:
-   - `standards/01-Projektstandard.md`
+- Projektstandard: `standards/01-Projektstandard.md`
+- Inhalt: `inhalte/Inhalt Modul.md`
+- Quellen-Prompt (Einzelaufgabe): `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md`
 
-2. Modulinhalt lesen:
-   - `inhalte/02-Inhalt-Modul.md`
+## Status Modul 08
 
-3. Vor fachlicher Ausarbeitung amtliches Quellenverzeichnis erstellen:
-   - `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md`
+| Kapitel | Quellen-Gate | Lernskript |
+|---------|--------------|------------|
+| 01 | bestanden | fertig |
+| 02 | bestanden | fertig |
+| 03 | bestanden | fertig |
+| 04 | bestanden | fertig |
+| 05 | bestanden | fertig |
 
-4. Ausbildungsquellen nur nachrangig auswerten:
-   - `sources/training/`
+## Status
 
-5. Kapitel 1 als Musterkapitel bauen:
-   - Strukturdiagnose
-   - Quellenverzeichnis
-   - Quellen-Gate
-   - Lernskript
-   - Kurzfassung
-   - Pruefungsfragen
-   - Karteikarten
-   - Gate-Pruefung
+Modul 08: alle 5 Kapitel als Grundfassung fertig. Gesamtstatus: `builds/modul-08/Modul-08-Gesamtstatus-Grundfassung.md`
 
-6. Nach bestandenem Musterkapitel-Gate:
-   - `prompts/08-Modul-Build-Prompt-Sachkunde.md` fuer die weitere Modulausarbeitung nutzen.
+## Gesamtskript
 
-## Qualitaets-Gates
+- `output/lernskript/Modul-08-Gesamtskript.md`
 
-- Gate 1 prueft die Struktur.
-- Gate 2 prueft die Quellenbasis.
-- Gate 3 prueft Aktualitaet und Reformstand.
-- Gate 4 prueft die Trennung von Quelle, Zusammenfassung, Pruefung und Praxis.
-- Gate 5 prueft Pruefungstauglichkeit.
-- Gate 6 prueft Praxisnaehe.
-- Gate 7 prueft Konsistenz und Ableitung.
+## Optionaler Naechster Schritt
 
-## Harte Regel
-
-Kurzfassung, Pruefungsfragen, Falltraining und Karteikarten duerfen keine neuen fachlichen Aussagen enthalten. Alles muss auf Lernskript, Quellenbasis oder offene Punkte rueckfuehrbar sein.
+- Falltraining befuellen
+- Besondere Mitwirkung SGB II/III vertiefen
 
 ## Ergebnisstatus
 
-Alle Ergebnisse sind Arbeitsfassungen. Sie ersetzen keine juristische Pruefung.
+Alle Ergebnisse sind Arbeitsfassungen. Keine finale juristische Pruefung.

@@ -115,7 +115,7 @@ Die Trennung ist praktisch wichtig: Ein Antrag, ein Bescheid, ein Widerspruch un
 ## 9. Typische Pruefungsfragen
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 08 Kapitel 1?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Welche Norm beschreibt den Grundauftrag des Sozialgesetzbuchs?
    - Musterantwort: SGB I § 1.

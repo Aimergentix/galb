@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 2 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 2 aus `inhalte/Inhalt-Modul.md`:
 
 `Anordnung eines Einwilligungsvorbehalts: Voraussetzungen, Grenzen, Verfahren`.
 
@@ -78,7 +78,7 @@ Ziel ist die Quellenbasis fuer die spaetere Grundfassung zu Modul 01 Kapitel 2. 
 
 ## Korrektur- Und Recherchebedarf
 
-- Die Ausbildungsquelle nennt das Kapitel als `Anordnung eines Einwilligungsvorbehalts`; die verbindliche Modulstruktur ist `inhalte/02-Inhalt-Modul.md`.
+- Die Ausbildungsquelle nennt das Kapitel als `Anordnung eines Einwilligungsvorbehalts`; die verbindliche Modulstruktur ist `inhalte/Inhalt-Modul.md`.
 - Die Aussage `nur fuer Willenserklaerungen, nicht fuer rechtsgeschaeftsaehnliche oder tatsaechliche Handlungen` ist aus BGB § 1825 Abs. 1 abzuleiten und in der Lernfassung vorsichtig zu formulieren: Normtext spricht von `Willenserklaerung`; die weitergehende Abgrenzung aus der Ausbildungsquelle bleibt didaktische Auslegung.
 - Die Ausbildungsquelle nennt `Verloebnis` als ausgeschlossenen Gegenstand; BGB § 1825 Abs. 2 nennt aktuell Ehe, Verfuegungen von Todes wegen, Anfechtung/Aufhebung eines Erbvertrags und bestimmte zustimmungsfreie Willenserklaerungen. `Verloebnis` nicht ungeprueft als aktuelle Normaussage uebernehmen.
 - Die Aussage zu GmbH-Geschaeftsfuehrer oder AG-Vorstand bei Einwilligungsvorbehalt in Vermoegensangelegenheiten braucht vor Verwendung eine eigene Spezialnormpruefung. Fuer die Kapitel-2-Grundfassung ist sie nicht erforderlich.

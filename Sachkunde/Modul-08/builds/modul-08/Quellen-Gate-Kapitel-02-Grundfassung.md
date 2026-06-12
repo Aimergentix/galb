@@ -6,7 +6,7 @@ Status: Quellen-Gate vor fachlicher Ausarbeitung. Keine finale juristische Freig
 
 - Kapitel: `Leistungen zur Sicherung des Lebensunterhalts einschliesslich der Kosten der Unterkunft, vor allem nach dem SGB II und XII`
 - Quellenverzeichnis: `output/quellen/Amtliches-Quellenverzeichnis-Modul-08-Kapitel-02.md`
-- Strukturgrundlage: `inhalte/02-Inhalt-Modul.md`
+- Strukturgrundlage: `inhalte/Inhalt-Modul.md`
 
 ## Gate 1: Struktur
 

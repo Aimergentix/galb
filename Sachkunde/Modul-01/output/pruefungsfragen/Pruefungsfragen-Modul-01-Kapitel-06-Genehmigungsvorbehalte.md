@@ -5,7 +5,7 @@ Status: Abgeleitet aus `output/lernskript/Modul-01-Kapitel-06-Genehmigungsvorbeh
 ## Fragen Mit Musterantworten
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 01 Kapitel 6?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Was bedeutet Genehmigungsvorbehalt?
    - Musterantwort: Der Betreuer braucht fuer bestimmte Entscheidungen die Genehmigung des Betreuungsgerichts.

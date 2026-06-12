@@ -10,7 +10,7 @@ Der Prozess arbeitet prozesspruefend, nicht kreativ erweiternd. Er erzeugt Lernm
 
 ## Ausgangspunkt Aus Dem Pilot
 
-- Gate 1 wurde bestanden: Die Modulstruktur aus `inhalte/02-Inhalt-Modul.md` ist als Arbeitsrahmen tragfaehig.
+- Gate 1 wurde bestanden: Die Modulstruktur aus `inhalte/Inhalt-Modul.md` ist als Arbeitsrahmen tragfaehig.
 - Gates 2 bis 6 wurden nur teilweise bestanden: Quellenbasis, Ebenentrennung, Pruefungslogik, Praxisbezug und Ableitung brauchen Nacharbeit.
 - Die Ausbildungsquelle ist als Lern- und Hinweisquelle nutzbar, aber nicht als primaere Rechtsquelle.
 - Ein Vollausbau ohne amtliches Quellenverzeichnis wuerde bekannte Risiken skalieren.

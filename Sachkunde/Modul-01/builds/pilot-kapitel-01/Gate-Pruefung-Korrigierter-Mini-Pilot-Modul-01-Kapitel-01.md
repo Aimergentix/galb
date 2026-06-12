@@ -14,7 +14,7 @@ Geprueft wurden:
 ## Gate 1: Struktur-Gate
 
 - Status: bestanden.
-- Begruendung: Kapitel 1 folgt der Struktur aus `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage.
+- Begruendung: Kapitel 1 folgt der Struktur aus `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage.
 - Risiko: Die Ausbildungsquelle gliedert relevante Inhalte weiterhin unter `2. Errichtung einer Betreuung`.
 - Korrektur: Gliederungsabweichung ist dokumentiert; Modulstruktur entscheidet.
 

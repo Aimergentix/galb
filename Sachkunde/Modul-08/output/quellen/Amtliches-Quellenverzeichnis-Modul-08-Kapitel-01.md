@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 1 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 1 aus `inhalte/Inhalt-Modul.md`:
 
 `Das Sozialrecht (SGB und SGG) im Ueberblick`.
 
@@ -65,7 +65,7 @@ Ziel ist die Quellenbasis fuer das Musterkapitel zu Modul 08 Kapitel 1. Ausbildu
 
 ## Korrektur- Und Recherchebedarf
 
-- Die Ausbildungsquellen ordnen die Themen nicht vollstaendig in der BtRegV-Reihenfolge. Fuer die Lernfassung entscheidet `inhalte/02-Inhalt-Modul.md`.
+- Die Ausbildungsquellen ordnen die Themen nicht vollstaendig in der BtRegV-Reihenfolge. Fuer die Lernfassung entscheidet `inhalte/Inhalt-Modul.md`.
 - SGG ist in den Ausbildungsquellen nur knapp belegt. SGG-Aussagen muessen unmittelbar aus SGG-Normen abgeleitet werden.
 - Kapitel 1 darf keine Detaildarstellung der Leistungen nach SGB II, SGB XII, SGB V, SGB VI oder SGB XI vorwegnehmen. Diese Bereiche sind in den spaeteren Kapiteln erneut mit eigenen Quellenverzeichnissen zu pruefen.
 - BtRegV § 3 ist als amtlicher Fundort bestimmt; fuer eine spaetere Schlussfassung sollte der konkrete Normabruf nochmals protokolliert werden.

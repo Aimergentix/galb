@@ -5,7 +5,7 @@ Status: Abgeleitet aus `output/lernskript/Modul-01-Kapitel-05-Berichts-Auskunfts
 ## Fragen Mit Musterantworten
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 01 Kapitel 5?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Welche Norm regelt Berichte ueber die persoenlichen Verhaeltnisse?
    - Musterantwort: BGB § 1863.

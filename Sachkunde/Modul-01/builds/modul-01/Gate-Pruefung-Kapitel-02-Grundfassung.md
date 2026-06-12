@@ -18,7 +18,7 @@ Grundlage:
 ## Gate 1: Struktur-Gate
 
 - Status: bestanden.
-- Begruendung: Kapitel 2 folgt `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage.
+- Begruendung: Kapitel 2 folgt `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage.
 
 ## Gate 2: Quellen-Gate
 

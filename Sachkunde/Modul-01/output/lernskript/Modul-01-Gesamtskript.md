@@ -6,7 +6,7 @@ Status: Modul-01-Grundfassung / redaktionelle Lesefassung. Keine finale juristis
 
 Dieses Gesamtskript fuehrt die freigegebenen Grundfassungen von Modul 01 Kapitel 1 bis 6 zusammen. Es ersetzt nicht die kapitelbezogenen Quellenverzeichnisse und Gate-Pruefungen, sondern dient als zusammenhaengende Lernfassung.
 
-Verbindliche Modulstruktur nach `inhalte/02-Inhalt-Modul.md` und BtRegV-Anlage:
+Verbindliche Modulstruktur nach `inhalte/Inhalt-Modul.md` und BtRegV-Anlage:
 
 1. Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung
 2. Anordnung eines Einwilligungsvorbehalts: Voraussetzungen, Grenzen, Verfahren

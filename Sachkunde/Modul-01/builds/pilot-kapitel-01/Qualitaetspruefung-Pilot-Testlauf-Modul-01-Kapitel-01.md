@@ -8,7 +8,7 @@ Geprueft wurde die Datei `builds/pilot-kapitel-01/Pilot-Testlauf Modul 01 Kapite
 
 - `START-HERE.md`
 - `standards/01-Projektstandard.md`
-- `inhalte/02-Inhalt-Modul.md`
+- `inhalte/Inhalt-Modul.md`
 - `prompts/03-Pilot-Build-Prompt.md`
 - `standards/04-Prozessprotokoll-Standard`
 
@@ -17,7 +17,7 @@ Geprueft wurde die Datei `builds/pilot-kapitel-01/Pilot-Testlauf Modul 01 Kapite
 - Status: bestanden.
 - Begruendung: Modulnummer, Modultitel, Strukturquelle, Kapiteluebersicht und Testkapitel sind dokumentiert.
 - Risiken: Die Ausbildungsquelle gliedert Verfahren und Sachverhaltsermittlung unter `2. Errichtung einer Betreuung`, obwohl die Modulstruktur diese Begriffe bereits in Kapitel 1 nennt.
-- Notwendige Korrekturen: Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`; Quellenabschnitte sind entsprechend umzusortieren und zu markieren.
+- Notwendige Korrekturen: Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`; Quellenabschnitte sind entsprechend umzusortieren und zu markieren.
 
 ## Gate 2: Quellen-Gate
 

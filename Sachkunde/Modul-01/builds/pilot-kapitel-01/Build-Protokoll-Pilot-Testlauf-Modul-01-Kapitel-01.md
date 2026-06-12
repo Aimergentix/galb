@@ -10,13 +10,13 @@ Status: Prozessprotokoll fuer kontrollierten Pilot-Testlauf. Keine finale jurist
 Strukturdiagnose.
 
 ### Kontext
-Bearbeitet wurde ausschliesslich `Modul-01`; Grundlage waren `START-HERE.md`, `standards/01-Projektstandard.md`, `inhalte/02-Inhalt-Modul.md`, `prompts/03-Pilot-Build-Prompt.md` und `standards/04-Prozessprotokoll-Standard`.
+Bearbeitet wurde ausschliesslich `Modul-01`; Grundlage waren `START-HERE.md`, `standards/01-Projektstandard.md`, `inhalte/Inhalt-Modul.md`, `prompts/03-Pilot-Build-Prompt.md` und `standards/04-Prozessprotokoll-Standard`.
 
 ### Ziel
 Erkennen, ob die Kapitelstruktur fuer einen kleinen Testlauf eindeutig genug ist.
 
 ### Vorgehen
-Die Modulstruktur wurde aus `inhalte/02-Inhalt-Modul.md` entnommen und mit den Projektstandards abgeglichen.
+Die Modulstruktur wurde aus `inhalte/Inhalt-Modul.md` entnommen und mit den Projektstandards abgeglichen.
 
 ### Ergebnis
 Modulnummer, Modultitel und sechs Themen wurden erkannt. Kapitel 1 wurde als Testkapitel bestimmt: `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
@@ -37,13 +37,13 @@ Die spaeter gelesene Ausbildungsquelle weicht in ihrer internen Gliederung von d
 `Kapitel 1 ist als Testkapitel eindeutig erkannt; die konkrete Zuordnung einzelner Ausbildungsquellenabschnitte bleibt wegen Gliederungsabweichung noch zu pruefen.`
 
 ### Korrektur
-Die Gliederungsabweichung wurde zunaechst als Unsicherheit dokumentiert. Nach Review gilt: Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
+Die Gliederungsabweichung wurde zunaechst als Unsicherheit dokumentiert. Nach Review gilt: Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
 
 ### Generalisierbare Regel
 Bei Abweichungen zwischen Modulstruktur und Ausbildungsquelle darf die Abweichung nicht verdeckt werden.
 
 ### Prompt-Regel-Kandidat
-Wenn Strukturquelle und Ausbildungsquelle unterschiedlich gliedern, verwende `inhalte/02-Inhalt-Modul.md` als verbindliche Struktur und dokumentiere jede Umzuordnung mit Quellenabschnittsmarkierung.
+Wenn Strukturquelle und Ausbildungsquelle unterschiedlich gliedern, verwende `inhalte/Inhalt-Modul.md` als verbindliche Struktur und dokumentiere jede Umzuordnung mit Quellenabschnittsmarkierung.
 
 ### Gate-Bezug
 Gate 1: Struktur-Gate.
@@ -66,7 +66,7 @@ Eine minimale Quellenbasis herstellen, ohne neue Quellen oder Inhalte zu erfinde
 Die Dateien im Ordner wurden auf relevante Inhalte zu Betreuerbestellung, Voraussetzungen, Verfahren und Sachverhaltsermittlung geprueft.
 
 ### Ergebnis
-Verwendet wurden `inhalte/02-Inhalt-Modul.md` als Strukturquelle und `sources/training/GBB Skript Modul 01 - Betreuerbestellung-vanilla-markdown.md` als Ausbildungsquelle. `sources/working-notes/notizen.md` wurde nicht als fachliche Quelle verwendet. `sources/working-notes/tmp.md` wurde nur als Meta-Kontext erkannt.
+Verwendet wurden `inhalte/Inhalt-Modul.md` als Strukturquelle und `sources/training/GBB Skript Modul 01 - Betreuerbestellung-vanilla-markdown.md` als Ausbildungsquelle. `sources/working-notes/notizen.md` wurde nicht als fachliche Quelle verwendet. `sources/working-notes/tmp.md` wurde nur als Meta-Kontext erkannt.
 
 ### Qualitätsbewertung
 - Teilweise bestanden

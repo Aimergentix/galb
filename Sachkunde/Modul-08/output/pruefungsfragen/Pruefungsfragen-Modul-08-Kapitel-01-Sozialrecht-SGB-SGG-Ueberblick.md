@@ -5,7 +5,7 @@ Status: Abgeleitet aus `output/lernskript/Modul-08-Kapitel-01-Sozialrecht-SGB-SG
 ## Fragen Mit Musterantworten
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 08 Kapitel 1?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Wie lautet das Thema von Modul 08?
    - Musterantwort: `Sozialrecht 1: Kenntnisse des Sozialrechts`.

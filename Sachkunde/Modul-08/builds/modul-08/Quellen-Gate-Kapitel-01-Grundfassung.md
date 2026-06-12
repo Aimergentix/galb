@@ -11,7 +11,7 @@ Status: Quellen-Gate vor fachlicher Ausarbeitung. Keine finale juristische Freig
 ## Gate 1: Struktur
 
 - Status: bestanden.
-- Begruendung: Die Kapitelstruktur folgt `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage. Abweichungen der Ausbildungsquellen sind dokumentiert.
+- Begruendung: Die Kapitelstruktur folgt `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage. Abweichungen der Ausbildungsquellen sind dokumentiert.
 
 ## Gate 2: Amtliche Quellenbasis
 

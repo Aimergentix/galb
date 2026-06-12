@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 5 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 5 aus `inhalte/Inhalt-Modul.md`:
 
 `Berichtspflichten, Auskunftspflichten und Mitteilungspflichten`.
 

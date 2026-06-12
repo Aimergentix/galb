@@ -18,7 +18,7 @@ Der Vollausbau von Modul 01 ist dadurch noch nicht automatisch freigegeben. Der 
 
 ## Verbindliche Modulstruktur
 
-Quelle: `inhalte/02-Inhalt-Modul.md` mit Verweis auf die BtRegV-Anlage.
+Quelle: `inhalte/Inhalt-Modul.md` mit Verweis auf die BtRegV-Anlage.
 
 1. Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung
 2. Anordnung eines Einwilligungsvorbehalts: Voraussetzungen, Grenzen, Verfahren
@@ -27,7 +27,7 @@ Quelle: `inhalte/02-Inhalt-Modul.md` mit Verweis auf die BtRegV-Anlage.
 5. Berichtspflichten, Auskunftspflichten und Mitteilungspflichten
 6. Genehmigungsvorbehalte einschließlich Verfahren
 
-Bei Gliederungsabweichungen entscheidet `inhalte/02-Inhalt-Modul.md`.
+Bei Gliederungsabweichungen entscheidet `inhalte/Inhalt-Modul.md`.
 
 ## Grundregel Fuer Kapitel 2 Bis 6
 

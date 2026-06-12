@@ -42,7 +42,7 @@ Baue NUR Kapitel 1 als Musterkapitel:
 Lies zuerst diese Dateien:
 1. `START-HERE.md`
 2. `standards/01-Projektstandard.md`
-3. `inhalte/02-Inhalt-Modul.md`
+3. `inhalte/Inhalt-Modul.md`
 4. `prompts/03-Pilot-Build-Prompt.md`
 5. `standards/04-Prozessprotokoll-Standard`
 6. `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md`
@@ -80,7 +80,7 @@ Harte Sicherheitsregeln:
 5. Trenne Gesetz / Quelle, Zusammenfassung und Praxis sichtbar.
 6. Behaupte keine finale juristische Richtigkeit.
 7. Schreibe ausdrücklich, wenn Quellen fehlen oder geprüft werden müssen.
-8. Stoppe, wenn die Kapitelstruktur aus `inhalte/02-Inhalt-Modul.md` nicht eindeutig erkannt wird.
+8. Stoppe, wenn die Kapitelstruktur aus `inhalte/Inhalt-Modul.md` nicht eindeutig erkannt wird.
 9. Stoppe, wenn du für Kapitel 1 keine ausreichende Quellenbasis herstellen kannst, und erstelle dann nur Strukturdiagnose, Quellenlücken und Prozessprotokoll.
 10. Führe den Testlauf nicht über Kapitel 1 hinaus fort.
 

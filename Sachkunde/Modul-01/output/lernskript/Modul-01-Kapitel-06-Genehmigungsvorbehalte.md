@@ -54,7 +54,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 6 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` Genehmigungsvorbehalte einschliesslich Verfahren. Ein Genehmigungsvorbehalt bedeutet in diesem Zusammenhang: Bestimmte Betreuerentscheidungen beduerfen zusaetzlich der Genehmigung des Betreuungsgerichts. Das unterscheidet sich vom Einwilligungsvorbehalt nach BGB § 1825, bei dem Willenserklaerungen des Betreuten von der Einwilligung des Betreuers abhaengen. Fundstellen: BGB §§ 1825, 1829 ff.
+Kapitel 6 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` Genehmigungsvorbehalte einschliesslich Verfahren. Ein Genehmigungsvorbehalt bedeutet in diesem Zusammenhang: Bestimmte Betreuerentscheidungen beduerfen zusaetzlich der Genehmigung des Betreuungsgerichts. Das unterscheidet sich vom Einwilligungsvorbehalt nach BGB § 1825, bei dem Willenserklaerungen des Betreuten von der Einwilligung des Betreuers abhaengen. Fundstellen: BGB §§ 1825, 1829 ff.
 
 Der Massstab fuer Betreuerentscheidungen bleibt BGB § 1821. Auch wenn ein Genehmigungstatbestand erfuellt ist, geht es nicht um eine freie Zweckmaessigkeitsentscheidung des Betreuers, sondern um Wunschbindung, mutmasslichen Willen und Schutz des Betreuten. Bei medizinischen Entscheidungen ist BGB § 1827 wichtig, weil Patientenverfuegung, Behandlungswuensche und mutmasslicher Wille zu pruefen sind. Fundstellen: BGB §§ 1821, 1827.
 

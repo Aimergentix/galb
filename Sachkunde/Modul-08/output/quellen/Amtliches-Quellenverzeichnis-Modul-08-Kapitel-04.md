@@ -4,7 +4,7 @@ Status: Quellenreview. Keine finale juristische Freigabe.
 
 ## Pruefgegenstand
 
-Geprueft wurde Kapitel 4 aus `inhalte/02-Inhalt-Modul.md`:
+Geprueft wurde Kapitel 4 aus `inhalte/Inhalt-Modul.md`:
 
 `Ermittlung, Geltendmachung und Durchsetzung von sozialrechtlichen Anspruechen`.
 

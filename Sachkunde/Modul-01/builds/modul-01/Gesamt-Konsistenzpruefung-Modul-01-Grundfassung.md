@@ -45,7 +45,7 @@ Status: bestanden.
 
 Begruendung:
 
-- Die Kapitel 1 bis 6 folgen `inhalte/02-Inhalt-Modul.md` und der BtRegV-Anlage.
+- Die Kapitel 1 bis 6 folgen `inhalte/Inhalt-Modul.md` und der BtRegV-Anlage.
 - Die Reihenfolge ist konsistent:
   1. Betreuerbestellung
   2. Einwilligungsvorbehalt

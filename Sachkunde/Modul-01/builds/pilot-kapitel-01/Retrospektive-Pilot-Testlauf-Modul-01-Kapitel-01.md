@@ -15,7 +15,7 @@ Der Pilot hat den Prozess als Arbeitsmodell bestaetigt, aber keine Freigabe fuer
 
 ## Generalisierbare Regeln
 
-1. `inhalte/02-Inhalt-Modul.md` beziehungsweise die jeweilige Modulstruktur entscheidet bei Gliederungsabweichungen gegenueber Ausbildungsquellen.
+1. `inhalte/Inhalt-Modul.md` beziehungsweise die jeweilige Modulstruktur entscheidet bei Gliederungsabweichungen gegenueber Ausbildungsquellen.
 2. Ausbildungsquellen sind nachrangige Arbeitsquellen und keine primaere fachliche Grundlage fuer finale Rechtsaussagen.
 3. Vor jeder fachlichen Ausarbeitung ist ein amtliches Quellenverzeichnis zu erstellen.
 4. Quellen vor dem 01.01.2023 sind wegen der Reform des Vormundschafts- und Betreuungsrechts als potenziell veraltet zu markieren.
@@ -29,7 +29,7 @@ Der Pilot hat den Prozess als Arbeitsmodell bestaetigt, aber keine Freigabe fuer
 - Kapitel 1 ist nach Review vollstaendig pruefungszentral.
 - Die Registrierung beruflicher Betreuer nach § 23 BtOG ist als oeffentlich-rechtlicher Statusakt vom gerichtlichen Bestellungsakt nach § 1816 BGB zu trennen.
 - § 1813 BGB ist nicht die Norm fuer die gerichtliche Betreuerbestellung.
-- Die vorhandene Ausbildungsquelle gliedert Inhalte anders als `inhalte/02-Inhalt-Modul.md`; diese Abweichung muss bei der Quellenabschnittsmarkierung sichtbar bleiben.
+- Die vorhandene Ausbildungsquelle gliedert Inhalte anders als `inhalte/Inhalt-Modul.md`; diese Abweichung muss bei der Quellenabschnittsmarkierung sichtbar bleiben.
 - Das Original-PDF muss gegen die Markdown-Konvertierung abgeglichen werden.
 
 ## Fehlende Prozessbausteine

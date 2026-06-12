@@ -5,7 +5,7 @@ Status: Abgeleitet aus `output/lernskript/Modul-01-Kapitel-02-Einwilligungsvorbe
 ## Fragen Mit Musterantworten
 
 1. Welche Quelle bestimmt die Kapitelstruktur fuer Modul 01 Kapitel 2?
-   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/02-Inhalt-Modul.md`.
+   - Musterantwort: Die BtRegV-Anlage zu § 3 Abs. 4 in Verbindung mit `inhalte/Inhalt-Modul.md`.
 
 2. Welche Norm regelt den Einwilligungsvorbehalt?
    - Musterantwort: BGB § 1825.

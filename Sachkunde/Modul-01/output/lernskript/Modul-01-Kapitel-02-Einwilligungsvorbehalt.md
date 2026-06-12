@@ -57,7 +57,7 @@ Risiken:
 
 ## 4. Quellennahe Zusammenfassung
 
-Kapitel 2 behandelt nach BtRegV-Anlage und `inhalte/02-Inhalt-Modul.md` die Anordnung eines Einwilligungsvorbehalts mit Voraussetzungen, Grenzen und Verfahren. Die BtRegV-Anlage ist die Strukturquelle fuer Modul 1; Ausbildungsquellen bleiben nachrangige didaktische Hilfen.
+Kapitel 2 behandelt nach BtRegV-Anlage und `inhalte/Inhalt-Modul.md` die Anordnung eines Einwilligungsvorbehalts mit Voraussetzungen, Grenzen und Verfahren. Die BtRegV-Anlage ist die Strukturquelle fuer Modul 1; Ausbildungsquellen bleiben nachrangige didaktische Hilfen.
 
 BGB § 1825 Abs. 1 regelt die Grundvoraussetzungen. Das Betreuungsgericht ordnet einen Einwilligungsvorbehalt an, soweit dies erforderlich ist, um eine erhebliche Gefahr fuer die Person oder das Vermoegen des Betreuten abzuwenden. Der Einwilligungsvorbehalt betrifft Willenserklaerungen, die einen Aufgabenbereich des Betreuers betreffen. Gegen den freien Willen des Volljaehrigen darf er nicht angeordnet werden. Fundstellen: BGB § 1825 Abs. 1; BT-Drs. 19/24445, `Zu § 1825`.
 
