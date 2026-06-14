@@ -254,3 +254,11 @@ Barrierefreie Kommunikation, leichte Sprache
 Drei- oder Mehrparteien-Interaktion mit betreuten Menschen
 Erkennen und Ermitteln von Wunsch, Wille und Präferenzen von betreuten Menschen in der Kommunikation einschließlich biographischer Aspekte und Werthaltungen
 Methoden der Unterstützung bei der Entscheidungsfindung betreuter Menschen und praktische Erprobung
+
+12. Literatur:
+
+    Handbuch Betreuungsrecht: Mit dem neuem Vergütungsrecht!
+    von Sybille M. Meier, Jelena Berz, Szymon Mazur 
+    ASIN ‏ : ‎ B0G5ZXD267
+    Herausgeber ‏ : ‎ C. F. Müller 
+    https://www.amazon.de/dp/B0G5ZXD267?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351

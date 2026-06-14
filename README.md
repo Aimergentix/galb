@@ -15,11 +15,12 @@ Der Kern ist nicht die Sammlung von Text, sondern die Uebersetzung von Recht in 
 
 ## Orientierung
 
+- `docs/`: offline gesicherte Anlagen als Ausgangsquellen.
 - `HTMLs/`: offline gesicherte BtRegV-Anlage als Ausgangsquelle.
 - `Sachkunde/`: modulspezifische Arbeitsunterlagen.
-- `Sachkunde/Modul-06/`: Vermoegenssorge 1 mit Skript, Quellen, Lernfragen und erster Standard-Lerneinheit.
 - `CONTEXT.md`: gemeinsame Begriffe und Arbeitsprinzipien.
 - `MODULE_MAP.md`: Uebersicht aller BtRegV-Module und Bearbeitungsstand.
+- `README.md`: this file
 
 ## Arbeitsprinzip
 
